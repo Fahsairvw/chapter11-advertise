@@ -69,6 +69,10 @@ async function main() {
         res.render("history", { videos: historyResponse.data.history });
     });
 
+    app.get("/advertise", (req, res) => {
+        res.render("advertise", {});
+    });
+
     //
     // HTTP GET route that streams video to the user's browser.
     //
